@@ -1,0 +1,5 @@
+Line 1: Python generators yield items one at a time.
+Line 2: This avoids loading the entire file into memory.
+Line 3: Useful for processing large logs or data files.
+Line 4: Each call to next() resumes where yield left off.
+Line 5: End of sample large_file.txt.
