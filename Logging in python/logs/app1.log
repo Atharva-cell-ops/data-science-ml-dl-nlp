@@ -1,0 +1,16 @@
+2026-12-16 19:41:28-Arithmetic App-DEBUG-Adding 10 + 15 = 25
+2026-12-16 19:41:28-Arithmetic App-DEBUG-Subtracting 15 - 10 = 5
+2026-12-16 19:41:28-Arithmetic App-DEBUG-Multiplying 10 * 20 = 200
+2026-12-16 19:41:28-Arithmetic App-ERROR-Division by zero error
+2026-12-16 19:42:06-Arithmetic App-DEBUG-Adding 10 + 15 = 25
+2026-12-16 19:42:06-Arithmetic App-DEBUG-Subtracting 15 - 10 = 5
+2026-12-16 19:42:06-Arithmetic App-DEBUG-Multiplying 10 * 20 = 200
+2026-12-16 19:42:06-Arithmetic App-ERROR-Division by zero error
+2026-12-16 19:42:21-Arithmetic App-DEBUG-Adding 10 + 15 = 25
+2026-12-16 19:42:21-Arithmetic App-DEBUG-Subtracting 15 - 10 = 5
+2026-12-16 19:42:21-Arithmetic App-DEBUG-Multiplying 10 * 20 = 200
+2026-12-16 19:42:21-Arithmetic App-DEBUG-Dividing 20 / 10 = 2.0
+2026-12-16 19:42:45-Arithmetic App-DEBUG-Adding 10 + 15 = 25
+2026-12-16 19:42:45-Arithmetic App-DEBUG-Subtracting 15 - 10 = 5
+2026-12-16 19:42:45-Arithmetic App-DEBUG-Multiplying 10 * 2 = 20
+2026-12-16 19:42:45-Arithmetic App-DEBUG-Dividing 20 / 10 = 2.0
